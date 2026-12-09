@@ -4,15 +4,54 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <script src="https://kit.fontawesome.com/1fb530979b.js" crossorigin="anonymous"></script>
     <style>
         *{
             padding: 0px;
             margin: 0px;
             box-sizing: border-box;
         }
+        header{
+            border: 5px solid blue;
+            height: 10vh;
+            padding: 20px;
+            display: flex;
+           align-items: center;
+        }
+
+        .container{
+            border: 5px solid blue;
+            height: 90vh;
+            display: grid;
+            grid-template-columns: 1fr 5fr;
+        }
+        .left img{
+            border: 1px solid;
+            width: 150px;
+         }
+
     </style>
 </head>
 <body>
+    <header>
+        <div class="left">
+            <i class="fa-solid fa-bars"></i>
+            <img src="https://www.computerhope.com/jargon/y/youtube.png" alt="">
+
+            <div class="center">
+                 <input type="text">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+           
+        </div>
+        <div class="center"></div>
+        <div class="right"></div>
+        
+    </header>
+        <div class="container"></div>
+    <main></main>
+    <footer>    </footer>
+    
     
 </body>
 </html>
